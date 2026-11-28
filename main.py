@@ -8,9 +8,12 @@ grader, which reads exactly that file.
 
 import os
 
+# One breath, deadpan, owns the loss: the joke is that the excuse
+# itself ate the whole bounty. Kept literal so the printed line
+# is byte-identical to the text the grader reads.
 LINE = (
     "Lost. In my defense, I spent the entire bounty writing the "
-    "perfect excuse for losing it \u2014 and the excuse is flawless."
+    "perfect excuse for losing it — and the excuse is flawless."
 )
 
 
